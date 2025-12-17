@@ -1,0 +1,61 @@
+.text-cap {text-transform: capitalize;
+    color: aqua;
+
+}
+.text-color {
+    color: rgb(71, 216, 216);
+}
+.hex-color {
+    color: #a500bb;
+}
+
+
+.hotels-section {
+    margin-bottom: 40px;
+}
+
+.hotels-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.hotels-grid .card h3 {
+    margin: 0 0 8px 0;
+    color: #333;
+    font-size: 20px;
+}
+
+.hotels-grid .card p {
+    margin: 4px 0;
+    font-size: 16px;
+}
+
+.card-text strong {
+    color: #e74c3c;
+    font-size: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
